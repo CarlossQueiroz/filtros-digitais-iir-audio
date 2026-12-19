@@ -56,6 +56,8 @@ Os áudios gerados pelos filtros estão na pasta [`Audios/`](Audios/), em WAV de
 | [`Sinal - tuba.wav`](Audios/Sinal%20-%20tuba.wav) | Só a tuba, separada do Sinal 1 |
 | [`Sinal - flautim.wav`](Audios/Sinal%20-%20flautim.wav) | Só o flautim, separado do Sinal 1 |
 
+🎬 **Comparação em vídeo:** [`antes_depois.mp4`](Video/antes_depois.mp4) toca 8 s da gravação com ruído e o mesmo trecho filtrado, seguidos da tuba e do flautim separados. O espectrograma acompanha o som.
+
 ---
 
 ## Como o projeto funciona, passo a passo
@@ -93,6 +95,7 @@ A discussão completa, com equações, figuras, tabelas e referências, está no
 ```
 ├── Artigo (unidade III) - Carlos e João.pdf   Artigo final
 ├── Audios/                 Áudios gerados pelos filtros
+├── Video/                  Vídeo comparando o áudio antes e depois do filtro
 ├── Codigos/
 │   ├── pds/                Biblioteca própria: análise espectral, projeto analógico,
 │   │                       discretização, estruturas de filtros, métricas, gráficos
